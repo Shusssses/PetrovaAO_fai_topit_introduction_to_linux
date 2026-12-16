@@ -1,0 +1,242 @@
+===========ДИАГНОСТИЧЕСКИЙ ОТЧЕТ О СИСТЕМЕ (v3) ===============
+
+=== Информация о хосте ===
+Дата формирования: Ср 16 дек 2026 03:31:28 MSK
+Имя хоста: debian-pc
+
+=== Информация о пользователях ===
+Пользователь, запустивший скрипт: root
+Залогиненные пользователи: aop-1    sshd         2026-12-16 00:43 (10.0.2.2)
+root     seat0        2026-12-16 00:42
+root     tty1         2026-12-16 00:42
+
+=== Информация о текущем каталоге ===
+Текущий каталог: /home/aop-1
+Содержимое каталога: итого 168
+drwx------ 10 aop-1 aop-1  4096 дек 16 03:28 .
+drwxr-xr-x  9 root  root   4096 ноя 22 22:22 ..
+-rw-------  1 aop-1 aop-1  3165 дек 16 02:13 .bash_history
+-rw-r--r--  1 aop-1 aop-1   220 ноя 22 19:45 .bash_logout
+-rw-r--r--  1 aop-1 aop-1  3526 ноя 22 19:45 .bashrc
+drwxrwxr-x  3 aop-1 aop-1  4096 ноя 23 12:58 .cache
+drwx------  4 aop-1 aop-1  4096 ноя 23 14:34 .config
+drwx------  5 aop-1 aop-1  4096 ноя 23 12:59 .copilot
+drwxrwxr-x  3 aop-1 aop-1  4096 ноя 23 12:58 .dotnet
+-rw-r--r--  1 root  root  16174 дек 16 03:30 inventory.txt
+drwx------  3 aop-1 aop-1  4096 ноя 23 00:59 .local
+-rw-------  1 aop-1 aop-1     0 ноя 23 18:02 nohup.out
+drwxrwxr-x  5 aop-1 aop-1  4096 дек 16 03:28 PASSPORT
+-rw-r--r--  1 aop-1 aop-1   807 ноя 22 19:45 .profile
+-rw-r--r--  1 aop-1 aop-1 35771 дек 16 02:12 report4.txt
+-rw-rw-r--  1 aop-1 aop-1     0 дек 16 00:45 report4.txt~
+-rw-rw-r--  1 aop-1 aop-1   692 ноя 23 01:26 script31
+-rwxrwxr-x  1 aop-1 sudo    137 ноя 23 15:40 script32
+-rw-rw-r--  1 aop-1 sudo  44769 ноя 23 18:10 script32.log
+drwx------  2 aop-1 aop-1  4096 ноя 23 00:41 .ssh
+-rw-r--r--  1 aop-1 sudo      0 ноя 23 13:06 .sudo_as_admin_successful
+-rw-rw-r--  1 aop-1 aop-1     0 ноя 22 20:45 test1.txt
+-rw-rw-r--  1 aop-1 aop-1     0 ноя 22 20:44 test.txt
+drwxr-x---  5 aop-1 aop-1  4096 дек 16 00:43 .vscode-server
+-rw-rw-r--  1 aop-1 aop-1   183 дек 16 00:21 .wget-hsts
+
+=== Информация о ядре и системе ===
+Версия ядра: Linux debian-pc 6.12.107+deb13-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.107-1 (2026-08-29) x86_64 GNU/Linux
+Разрядность системы: x86_64
+
+=== Версия ОС ===
+PRETTY_NAME=Debian GNU/Linux 13 (trixie)
+NAME=Debian GNU/Linux
+VERSION=13 (trixie)
+
+=== Информация о процессоре ===
+Модель процессора: 12th Gen Intel(R) Core(TM) i5-12450H
+Частота CPU (MHz): 
+Количество логических ядер: 2
+
+=== Кэш процессора ===
+L1d cache:                               64 KiB (2 instances)
+L1i cache:                               128 KiB (2 instances)
+L2 cache:                                4 MiB (2 instances)
+L3 cache:                                24 MiB (2 instances)
+
+=== Оперативная память ===
+Memory block size:                128M
+Total online memory:                2G
+
+=== Материнская плата ===
+	Manufacturer: Oracle Corporation
+	Product Name: VirtualBox
+	Version: 1.2
+	Serial Number: 0
+
+=== BIOS ===
+	Vendor: innotek GmbH
+	Version: VirtualBox
+	Release Date: 12/01/2006
+
+=== Устройства PCI ===
+00:00.0 Host bridge: Intel Corporation 440FX - 82441FX PMC [Natoma] (rev 02)
+00:01.0 ISA bridge: Intel Corporation 82371SB PIIX3 ISA [Natoma/Triton II]
+00:01.1 IDE interface: Intel Corporation 82371AB/EB/MB PIIX4 IDE (rev 01)
+00:02.0 VGA compatible controller: VMware SVGA II Adapter
+00:03.0 Ethernet controller: Intel Corporation 82540EM Gigabit Ethernet Controller (rev 02)
+00:04.0 System peripheral: InnoTek Systemberatung GmbH VirtualBox Guest Service
+00:05.0 Multimedia audio controller: Intel Corporation 82801AA AC'97 Audio Controller (rev 01)
+00:06.0 USB controller: Apple Inc. KeyLargo/Intrepid USB
+00:07.0 Bridge: Intel Corporation 82371AB/EB/MB PIIX4 ACPI (rev 08)
+00:0b.0 USB controller: Intel Corporation 82801FB/FBM/FR/FW/FRW (ICH6 Family) USB2 EHCI Controller
+00:0d.0 SATA controller: Intel Corporation 82801HM/HEM (ICH8M/ICH8M-E) SATA Controller [AHCI mode] (rev 02)
+
+=========================================================
+=== Пользователи (root и обычные, UID >= 1000) ===
+Пользователь: root (UID: 0)
+  Группы: root
+  Последний вход: root             tty1                                                Wed Dec 16 00:42:45 +0300 2026
+  Последняя смена пароля: Sep 28, 2026
+-----------------------------------
+Пользователь: shustrik (UID: 1000)
+  Группы: shustrik cdrom floppy audio dip video plugdev users netdev bluetooth
+  Последний вход: shustrik                                                             **Never logged in**
+  Последняя смена пароля: Sep 28, 2026
+-----------------------------------
+Пользователь: aop-1 (UID: 1001)
+  Группы: aop-1 sudo users
+  Последний вход: aop-1            ssh      10.0.2.2                                   Wed Dec 16 00:43:00 +0300 2026
+  Последняя смена пароля: Nov 22, 2026
+-----------------------------------
+Пользователь: u1 (UID: 1002)
+  Группы: u1 project
+  Последний вход: u1                                                                   **Never logged in**
+  Последняя смена пароля: Nov 22, 2026
+-----------------------------------
+Пользователь: u2 (UID: 1003)
+  Группы: u2 project
+  Последний вход: u2                                                                   **Never logged in**
+  Последняя смена пароля: Nov 23, 2026
+-----------------------------------
+Пользователь: u3 (UID: 1004)
+  Группы: u3 project
+  Последний вход: u3                                                                   **Never logged in**
+  Последняя смена пароля: Nov 22, 2026
+-----------------------------------
+Пользователь: u4 (UID: 1005)
+  Группы: u4 readers
+  Последний вход: u4                                                                   **Never logged in**
+  Последняя смена пароля: Nov 22, 2026
+-----------------------------------
+Пользователь: u5 (UID: 1006)
+  Группы: u5 readers
+  Последний вход: u5                                                                   **Never logged in**
+  Последняя смена пароля: Nov 22, 2026
+-----------------------------------
+
+=== Параметры sshd (эффективные значения) ===
+port 22
+logingracetime 30
+maxauthtries 2
+permitrootlogin no
+pubkeyauthentication yes
+passwordauthentication no
+
+=== Топ-5 процессов по потреблению памяти (%MEM) ===
+    PID    PPID USER     %MEM CMD
+   1248    1138 aop-1     9.3 /home/aop-1/.vscode-server/cli/servers/Stable-c1c08d4bc39acf595a956a93846b9cd257d466af/server/node --dns-result-order=ipv4first /home/aop-1/.vscode-server/cli/servers/Stable-c1c08d4bc39acf595a956a93846b9cd257d466af/server/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=false
+   1182    1138 aop-1     7.5 /home/aop-1/.vscode-server/cli/servers/Stable-c1c08d4bc39acf595a956a93846b9cd257d466af/server/node /home/aop-1/.vscode-server/cli/servers/Stable-c1c08d4bc39acf595a956a93846b9cd257d466af/server/out/bootstrap-fork --type=agentHost --logsPath /home/aop-1/.vscode-server/data/logs/20261216T004300 --user-data-dir /home/aop-1/.vscode-server/data --telemetry-level all
+   1138    1134 aop-1     6.3 /home/aop-1/.vscode-server/cli/servers/Stable-c1c08d4bc39acf595a956a93846b9cd257d466af/server/node /home/aop-1/.vscode-server/cli/servers/Stable-c1c08d4bc39acf595a956a93846b9cd257d466af/server/out/server-main.js --connection-token=remotessh --accept-server-license-terms --start-server --enable-remote-auto-shutdown --socket-path=/tmp/code-444e1684-9e26-445d-8603-2f84a775775c
+   1226    1182 aop-1     4.3 /home/aop-1/.vscode-server/cli/servers/Stable-c1c08d4bc39acf595a956a93846b9cd257d466af/server/node_modules/@microsoft/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime --headless --no-auto-update --log-level info --stdio --no-auto-login
+   1194    1138 aop-1     4.2 /home/aop-1/.vscode-server/cli/servers/Stable-c1c08d4bc39acf595a956a93846b9cd257d466af/server/node /home/aop-1/.vscode-server/cli/servers/Stable-c1c08d4bc39acf595a956a93846b9cd257d466af/server/out/bootstrap-fork --type=ptyHost --logsPath /home/aop-1/.vscode-server/data/logs/20261216T004300
+
+=== Подозрительные учётные записи ===
+Пользователи с UID 0 (кроме root):
+Пользователи с пустым паролем:
+
+=== Файлы с установленным битом SUID в /usr/bin и /usr/sbin ===
+/usr/bin/mount
+/usr/bin/su
+/usr/bin/gpasswd
+/usr/bin/newgrp
+/usr/bin/chsh
+/usr/bin/passwd
+/usr/bin/umount
+/usr/bin/sudo
+/usr/bin/chfn
+
+=== Диски ===
+Имя: /dev/sda | Объём: 5G | Модель: VBOX HARDDISK | Размер сектора: 512 | Кол-во секторов: 10485760
+Имя: /dev/sdb | Объём: 2G | Модель: VBOX HARDDISK | Размер сектора: 512 | Кол-во секторов: 4194304
+Имя: /dev/sdc | Объём: 2G | Модель: VBOX HARDDISK | Размер сектора: 512 | Кол-во секторов: 4194304
+Имя: /dev/sdd | Объём: 2G | Модель: VBOX HARDDISK | Размер сектора: 512 | Кол-во секторов: 4194304
+Имя: /dev/sde | Объём: 2G | Модель: VBOX HARDDISK | Размер сектора: 512 | Кол-во секторов: 4194304
+Имя: /dev/sdf | Объём: 2G | Модель: VBOX HARDDISK | Размер сектора: 512 | Кол-во секторов: 4194304
+Имя: /dev/sdg | Объём: 2G | Модель: VBOX HARDDISK | Размер сектора: 512 | Кол-во секторов: 4194304
+Имя: /dev/sdh | Объём: 2G | Модель: VBOX HARDDISK | Размер сектора: 512 | Кол-во секторов: 4194304
+Имя: /dev/sdi | Объём: 2G | Модель: VBOX HARDDISK | Размер сектора: 512 | Кол-во секторов: 4194304
+Имя: /dev/sr0 | Объём: 50.7M | Модель: VBOX CD-ROM | Размер сектора: 2048 | Кол-во секторов: 103812
+
+=== Разделы ===
+Имя: /dev/|-sda1 | Родитель: /dev/sda | Размер: 4.4G | Тип таблицы: dos | PARTUUID: 7be62ba2-01
+Имя: /dev/|-sda2 | Родитель: /dev/sda | Размер: 1K | Тип таблицы: dos | PARTUUID: 7be62ba2-02
+Имя: /dev/`-sda5 | Родитель: /dev/sda | Размер: 641M | Тип таблицы: dos | PARTUUID: 7be62ba2-05
+Имя: /dev/`-sdb1 | Родитель: /dev/sdb | Размер: 2G | Тип таблицы: gpt | PARTUUID: 67fbed62-b42a-43e8-9068-23d9d9e093ad
+Имя: /dev/`-sdc1 | Родитель: /dev/sdc | Размер: 2G | Тип таблицы: gpt | PARTUUID: 43933a30-e164-4397-8703-75d81755b786
+Имя: /dev/`-sdd1 | Родитель: /dev/sdd | Размер: 2G | Тип таблицы: gpt | PARTUUID: 2a6cc852-47d6-4740-9b86-dea7576bc506
+Имя: /dev/`-sde1 | Родитель: /dev/sde | Размер: 2G | Тип таблицы: gpt | PARTUUID: d44bf780-cdf2-4472-8c18-e2ce57016462
+Имя: /dev/`-sdf1 | Родитель: /dev/sdf | Размер: 2G | Тип таблицы: gpt | PARTUUID: 538a0f38-a6eb-45b5-a6f8-395d51ffe7cc
+Имя: /dev/`-sdg1 | Родитель: /dev/sdg | Размер: 2G | Тип таблицы: gpt | PARTUUID: 086bec0c-6f90-42b4-8437-e4fad83ccb27
+Имя: /dev/`-sdh1 | Родитель: /dev/sdh | Размер: 2G | Тип таблицы: gpt | PARTUUID: 4b8c360e-08a2-4a7a-b634-432f7c29718f
+Имя: /dev/`-sdi1 | Родитель: /dev/sdi | Размер: 2G | Тип таблицы: gpt | PARTUUID: 7e65e6c8-ddb8-46b4-bdf4-8f5067d0ff70
+
+=== Файловые системы ===
+Устройство: /dev/sda1 | Тип: ext4 | UUID: 3fc4a65f-68b2-4513-b614-bb9d9e03e3d6 | Метка: — | Размер: 4.3G | Занято: 3.5G | Использование: 88%
+Устройство: /dev/mapper/gr01-lv_linear | Тип: ext4 | UUID: 533cffc2-5adb-48dc-92e8-373336d825f6 | Метка: — | Размер: 3.9G | Занято: 800K | Использование: 1%
+Устройство: /dev/mapper/gr02-lv_stripe | Тип: ext4 | UUID: fbfb633e-1719-46a0-81dd-2e84091845d3 | Метка: — | Размер: 3.9G | Занято: 1.1M | Использование: 1%
+Устройство: /dev/mapper/gr03-lv_mirror | Тип: ext4 | UUID: edf611d8-9c4f-4378-ab64-c8a6d16f8716 | Метка: — | Размер: 974M | Занято: 284K | Использование: 1%
+
+=== Точки монтирования ===
+Источник: /dev/sda1 | Точка: / | Тип: ext4 | Опции: rw,relatime,errors=remount-ro
+Источник: pstore | Точка: | | Тип: |-/sys/fs/pstore | Опции: pstore
+Источник: bpf | Точка: | | Тип: |-/sys/fs/bpf | Опции: bpf
+Источник: debugfs | Точка: | | Тип: |-/sys/kernel/debug | Опции: debugfs
+Источник: tracefs | Точка: | | Тип: |-/sys/kernel/tracing | Опции: tracefs
+Источник: configfs | Точка: | | Тип: |-/sys/kernel/config | Опции: configfs
+Источник: fusectl | Точка: | | Тип: `-/sys/fs/fuse/connections | Опции: fusectl
+Источник: systemd-1 | Точка: | | Тип: `-/proc/sys/fs/binfmt_misc | Опции: autofs
+Источник: binfmt_misc | Точка: | | Тип: `-/proc/sys/fs/binfmt_misc | Опции: binfmt_misc
+Источник: udev | Точка: |-/dev | Тип: devtmpfs | Опции: rw,nosuid,relatime,size=980344k,nr_inodes=245086,mode=755,inode64
+Источник: devpts | Точка: | | Тип: |-/dev/pts | Опции: devpts
+Источник: mqueue | Точка: | | Тип: |-/dev/mqueue | Опции: mqueue
+Источник: hugetlbfs | Точка: | | Тип: `-/dev/hugepages | Опции: hugetlbfs
+Источник: /dev/mapper/gr01-lv_linear | Точка: |-/mnt/vol1 | Тип: ext4 | Опции: rw,relatime
+Источник: /dev/mapper/gr02-lv_stripe | Точка: |-/mnt/vol2 | Тип: ext4 | Опции: rw,relatime,stripe=32
+Источник: /dev/mapper/gr03-lv_mirror | Точка: `-/mnt/vol3 | Тип: ext4 | Опции: rw,relatime
+
+=== Проверка /etc/fstab (несмонтированные записи) ===
+Не смонтировано (запись в fstab для точки): /media/cdrom0
+Не смонтировано (запись в fstab для точки): /mnt/vol1
+Не смонтировано (запись в fstab для точки): /mnt/vol2
+Не смонтировано (запись в fstab для точки): /mnt/vol3
+
+=== LVM (Logical Volume Manager) ===
+--- Физические тома (PV) ---
+  /dev/sdb1 | gr01 | <2.00g | 0 
+  /dev/sdc1 | gr01 | <2.00g | 0 
+  /dev/sde1 | gr02 | <2.00g | 0 
+  /dev/sdf1 | gr02 | <2.00g | 0 
+  /dev/sdg1 | gr03 | <2.00g | 1016.00m
+  /dev/sdh1 | gr03 | <2.00g | 1016.00m
+  /dev/sdi1 | gr01 | <2.00g | <1.99g
+--- Группы томов (VG) ---
+  gr01 | 3 | 1 | <5.99g | <1.99g
+  gr02 | 2 | 1 | 3.99g | 0 
+  gr03 | 2 | 1 | 3.99g | 1.98g
+--- Логические тома (LV) ---
+  lv_linear | gr01 | 4.00g | -wi-ao---- |  | /dev/sdb1(0)
+  lv_linear | gr01 | 4.00g | -wi-ao---- |  | /dev/sdc1(0)
+  lv_linear | gr01 | 4.00g | -wi-ao---- |  | /dev/sdi1(0)
+  lv_stripe | gr02 | 3.99g | -wi-ao---- |  | /dev/sde1(0),/dev/sdf1(0)
+  lv_mirror | gr03 | 1.00g | rwi-aor--- | 100.00 | lv_mirror_rimage_0(0),lv_mirror_rimage_1(0)
+  [lv_mirror_rimage_0] | gr03 | 1.00g | iwi-aor--- |  | /dev/sdg1(1)
+  [lv_mirror_rimage_1] | gr03 | 1.00g | iwi-aor--- |  | /dev/sdh1(1)
+  [lv_mirror_rmeta_0] | gr03 | 4.00m | ewi-aor--- |  | /dev/sdg1(0)
+  [lv_mirror_rmeta_1] | gr03 | 4.00m | ewi-aor--- |  | /dev/sdh1(0)
+
