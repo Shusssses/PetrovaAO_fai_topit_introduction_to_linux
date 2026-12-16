@@ -157,12 +157,12 @@ if [ ! -s PASSPORT/tmp/disks.tmp ]; then echo "Физические диски �
 # TYPE=="part" фильтрует только разделы. PTTYPE - тип таблицы разделов (gpt/mbR), PARTUUID - идентификатор раздела
 LC_ALL=C lsblk -n -o NAME,TYPE,PKNAME,SIZE,PTTYPE,PARTUUID | awk '$2=="part" {
     printf "Имя: /dev/%s | Родитель: /dev/%s | Размер: %s | Тип таблицы: %s | PARTUUID: %s\n", $1, $3, $4, ($5==""?"—":$5), ($6==""?"—":$6)
-}' >> PASSPORT/tmp/partitions.tmp  #awk - фильтр, отбрасываем сами диски и др устр-ва
+}' >> PASSPORT/tmp/partitions.tmp 
 if [ ! -s PASSPORT/tmp/partitions.tmp ]; then echo "Разделы не найдены" > PASSPORT/tmp/partitions.tmp; fi
 
 # Файловые системы
 > PASSPORT/tmp/filesystems.tmp
-# df - отображение используемого дискового пространства; -x - исключаем след. ФС: виртуальные, специфичные для контейнеров/snap
+# df - отображение используемого дискового пространства; -x - исключаем виртуальные, специфичные для контейнеров/snap ФС
 LC_ALL=C df -hT -x tmpfs -x devtmpfs -x squashfs -x overlay 2>/dev/null | tail -n +2 | while read -r fs type size used avail use_pct mount; do
     uuid=$(LC_ALL=C blkid -s UUID -o value "$fs" 2>/dev/null)
     label=$(LC_ALL=C blkid -s LABEL -o value "$fs" 2>/dev/null)
